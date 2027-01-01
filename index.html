@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Gerado por scripts/gerar.py a partir de conteudo/. Não edite à mão. -->
+<title>Curso de Go (Golang) grátis em jogo: goroutines, channels, context e HTTP · Cheetah.go</title>
+<meta name="description" content="Ementa de um jogo grátis para aprender Go (Golang): slices, structs, interfaces, erros, goroutines, channels, context, mutex, net/http, testes e pprof. Em desenho, em português e inglês.">
+<meta name="theme-color" content="#f6e7c8">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://yucavalcante.com/cheetah-go/">
+<link rel="alternate" hreflang="pt-BR" href="https://yucavalcante.com/cheetah-go/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Code Fauna">
+<meta property="og:title" content="Curso de Go (Golang) grátis em jogo: goroutines, channels, context e HTTP · Cheetah.go">
+<meta property="og:description" content="Ementa de um jogo grátis para aprender Go (Golang): slices, structs, interfaces, erros, goroutines, channels, context, mutex, net/http, testes e pprof. Em desenho, em português e inglês.">
+<meta property="og:url" content="https://yucavalcante.com/cheetah-go/">
+<meta property="og:image" content="https://yucavalcante.com/cheetah-go/img/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Josefin+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css?v=1">
+<link rel="stylesheet" href="css/tema.css?v=1">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Course",
+ "name": "Curso de Go (Golang) grátis em jogo: goroutines, channels, context e HTTP · Cheetah.go",
+ "description": "Ementa de um jogo grátis para aprender Go (Golang): slices, structs, interfaces, erros, goroutines, channels, context, mutex, net/http, testes e pprof. Em desenho, em português e inglês.",
+ "url": "https://yucavalcante.com/cheetah-go/",
+ "inLanguage": [
+  "pt-BR",
+  "en"
+ ],
+ "isAccessibleForFree": true,
+ "educationalLevel": "Intermediário",
+ "teaches": [
+  "Go",
+  "Golang",
+  "goroutines",
+  "channels",
+  "select",
+  "context",
+  "sync.Mutex",
+  "WaitGroup",
+  "concorrência",
+  "slices e maps",
+  "structs e métodos",
+  "interfaces",
+  "generics",
+  "tratamento de erros",
+  "net/http",
+  "JSON",
+  "table-driven tests",
+  "fuzzing",
+  "pprof",
+  "race detector",
+  "ferramentas de linha de comando"
+ ],
+ "image": "https://yucavalcante.com/cheetah-go/img/capa.png",
+ "provider": {
+  "@type": "Organization",
+  "name": "Code Fauna",
+  "url": "https://yucavalcante.com/code-fauna/"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Yury Cavalcante",
+  "url": "https://yucavalcante.com/"
+ },
+ "offers": {
+  "@type": "Offer",
+  "price": 0,
+  "priceCurrency": "BRL",
+  "category": "Free"
+ },
+ "syllabusSections": [
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 1: Largada",
+   "description": "Pacote, função main, variáveis, tipos, constantes, gofmt e comando go"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 2: Sinais",
+   "description": "Condições, switch, o laço for, funções com vários retornos e defer"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 3: Bagagem",
+   "description": "Arrays, slices, capacidade, append, maps, textos e runas"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 4: Máquina",
+   "description": "Structs, métodos, ponteiros, valor zero e composição"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 5: Encaixe",
+   "description": "Interfaces pequenas, satisfação implícita, generics e quando não usar"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 6: Pane",
+   "description": "Erros como valores, contexto do erro, errors.Is e errors.As, panic e recover"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 7: Revezamento",
+   "description": "Goroutines, channels, fechamento, select e WaitGroup"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 8: Bandeira vermelha",
+   "description": "Context, cancelamento, prazo, vazamento de goroutine e trabalho em grupo"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 9: Box",
+   "description": "Mutex, corrida de dados, race detector, contador atômico, limite de trabalhadores e contrapressão"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 10: Posto de controle",
+   "description": "net/http, JSON, validação, prazos, logs e encerramento limpo"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 11: Oficina",
+   "description": "Módulos, dependências, testes em tabela, fuzzing, benchmark e pprof"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 12: Chegada",
+   "description": "Projeto final: uma ferramenta e um serviço, testados e entregues"
+  }
+ ]
+}
+</script>
+</head>
+<body data-titulo-pt="Curso de Go (Golang) grátis em jogo: goroutines, channels, context e HTTP · Cheetah.go" data-titulo-en="Free Go (Golang) course as a game: goroutines, channels, context and HTTP · Cheetah.go" class="lado-esquerda">
+<a class="skip" href="#principal"><span data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</span></a>
+
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna" data-aria-pt="Voltar para a Code Fauna" data-aria-en="Back to Code Fauna"><span aria-hidden="true">&lt;</span><span class="voltar-tx" aria-hidden="true"> Code Fauna</span></a>
+    <a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="32" height="32"><span>Cheetah<b>.go</b></span></a>
+    <nav aria-label="Seções" data-aria-pt="Seções" data-aria-en="Sections"><a href="#jornada"><span data-pt="Jornada" data-en="Journey">Jornada</span></a><a href="#jogar"><span data-pt="Missão" data-en="Mission">Missão</span></a><a href="#personagens"><span data-pt="Personagens" data-en="Characters">Personagens</span></a><a href="#projeto"><span data-pt="Projeto" data-en="Project">Projeto</span></a></nav>
+    <div class="ajustes">
+      <button type="button" class="ajuste" data-ajuste="movimento" aria-pressed="false" aria-label="Pausar animações" data-aria-pt="Pausar animações" data-aria-en="Pause animations"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="pt" aria-pressed="true">PT</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    </div>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="cena" id="inicio" aria-labelledby="titulo">
+    <div class="cena-arte com-recorte" style="--cel-ar:690/800;--cel-l:208.70%;--cel-x:-107.25%;--cel-y:-3.75%"><svg viewBox="0 0 1440 860" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="cena-t" ><title id="cena-t" data-pt="Cartaz art déco do Grande Rali das Dunas: o guepardo Cheetah salta diante de um sol enorme, com o lenço vermelho ao vento; embaixo, dois carros de corrida cruzam as dunas" data-en="Art deco poster for the Great Dune Rally: Cheetah leaps in front of a huge sun, red scarf in the wind; below, two racing cars cross the dunes">Cartaz art déco do Grande Rali das Dunas: o guepardo Cheetah salta diante de um sol enorme, com o lenço vermelho ao vento; embaixo, dois carros de corrida cruzam as dunas</title><image href="img/arte/cena.webp" width="1440" height="860" preserveAspectRatio="none"/></svg></div>
+    <div class="wrap cena-in">
+      <div class="hero-txt">
+        <p class="kicker"><a href="/code-fauna/">Code Fauna</a> / <span data-pt="Go (Golang) e concorrência" data-en="Go (Golang) and concurrency">Go (Golang) e concorrência</span></p>
+        <h1 id="titulo" style="--letras:10">Cheetah<span>.go</span></h1>
+        <p class="slogan" data-pt="Comece pequeno. Rode muitos. Termine limpo." data-en="Start small. Run many. Finish clean.">Comece pequeno. Rode muitos. Termine limpo.</p>
+        <p class="lead" data-pt="O Grande Rali das Dunas perdeu o sistema de mensagens. Com o guepardo Cheetah, você aprende Go do primeiro programa às goroutines, channels e context, e entrega um serviço HTTP que atende muita gente e sabe parar." data-en="The Great Dune Rally has lost its messaging system. With Cheetah, you learn Go from the first program to goroutines, channels and context, and deliver an HTTP service that handles a crowd and knows when to stop.">O Grande Rali das Dunas perdeu o sistema de mensagens. Com o guepardo Cheetah, você aprende Go do primeiro programa às goroutines, channels e context, e entrega um serviço HTTP que atende muita gente e sabe parar.</p>
+        <div class="hero-acoes">
+          <a class="btn primario" href="#jornada"><span data-pt="Ver a ementa" data-en="See the syllabus">Ver a ementa</span></a>
+          <a class="btn contorno" href="#jogar"><span data-pt="Experimente uma missão" data-en="Try a mission">Experimente uma missão</span></a>
+          <span class="status"><i aria-hidden="true"></i><span data-pt="Em desenho · jogo ainda não disponível" data-en="In design · game not available yet">Em desenho · jogo ainda não disponível</span></span>
+        </div>
+        <ul class="stats"><li><b>12</b><span data-pt="mundos" data-en="worlds">mundos</span></li><li><b>4</b><span data-pt="atos" data-en="acts">atos</span></li><li><b>PT/EN</b><span data-pt="bilíngue" data-en="bilingual">bilíngue</span></li><li><b>0</b><span data-pt="custo" data-en="cost">custo</span></li></ul>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="sobre" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 L90 30 L180 56 L270 30 L360 56 L450 30 L540 56 L630 30 L720 56 L810 30 L900 56 L990 30 L1080 56 L1170 30 L1260 56 L1350 30 L1440 56 V80Z"/></svg>
+    <div class="wrap sobre">
+      <div class="revela"><p class="rotulo" data-pt="Sobre o curso" data-en="About the course">Sobre o curso</p><p class="sobre-txt" data-pt="Cheetah.go é um jogo para aprender Go (Golang) e programação concorrente: goroutines, channels, select, context, mutex, net/http e pprof. A linguagem é pequena, e por isso cabe inteira no curso." data-en="Cheetah.go is a game to learn Go (Golang) and concurrent programming: goroutines, channels, select, context, mutex, net/http and pprof. The language is small, so the whole of it fits in the course.">Cheetah.go é um jogo para aprender Go (Golang) e programação concorrente: goroutines, channels, select, context, mutex, net/http e pprof. A linguagem é pequena, e por isso cabe inteira no curso.</p></div>
+      <dl class="revela">
+        <div><dt data-pt="Para quem é" data-en="Who it is for">Para quem é</dt><dd data-pt="Quem já programa um pouco e quer uma linguagem enxuta para serviços e ferramentas: pessoas de back-end, infraestrutura e dados. Pede lógica básica em qualquer linguagem." data-en="People who already code a little and want a lean language for services and tools: back-end, infrastructure and data folks. It asks for basic logic in any language.">Quem já programa um pouco e quer uma linguagem enxuta para serviços e ferramentas: pessoas de back-end, infraestrutura e dados. Pede lógica básica em qualquer linguagem.</dd></div>
+        <div><dt data-pt="Lugar na coleção" data-en="Place in the collection">Lugar na coleção</dt><dd data-pt="Trilha sugerida: Programação. Combina com Hermit.rs, em que você cuida da memória, e com Ant.api, que se aprofunda no projeto de APIs." data-en="Suggested track: Programming. It pairs with Hermit.rs, where you take care of memory, and with Ant.api, which goes deeper into API design.">Trilha sugerida: Programação. Combina com Hermit.rs, em que você cuida da memória, e com Ant.api, que se aprofunda no projeto de APIs.</dd></div>
+        <div><dt data-pt="Situação" data-en="Status">Situação</dt><dd data-pt="Próxima leva da Code Fauna, ainda sem número" data-en="Next batch of Code Fauna, no number yet">Próxima leva da Code Fauna, ainda sem número</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="jornada" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 L90 30 L180 56 L270 30 L360 56 L450 30 L540 56 L630 30 L720 56 L810 30 L900 56 L990 30 L1080 56 L1170 30 L1260 56 L1350 30 L1440 56 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="A jornada · ementa" data-en="The journey · syllabus">A jornada · ementa</span></small><span data-pt="O rali, em doze postos" data-en="The rally, in twelve stops">O rali, em doze postos</span></h2>
+      <p class="intro" data-pt="Cada posto cola um cartaz no muro e pede um programa, que continua em uso no posto seguinte. Você começa com poucas linhas e termina com o sistema inteiro do rali." data-en="Each stop puts a poster on the wall and asks for a program, which stays in use at the next one. You start with a few lines and finish with the whole rally system.">Cada posto cola um cartaz no muro e pede um programa, que continua em uso no posto seguinte. Você começa com poucas linhas e termina com o sistema inteiro do rali.</p>
+      <p class="intro dica" data-pt="São 12 mundos em 4 atos. Toque num cartaz para ver a missão e o que você sai sabendo." data-en="12 worlds in 4 acts. Tap a poster to see its mission and what you’ll be able to do.">São 12 mundos em 4 atos. Toque num cartaz para ver a missão e o que você sai sabendo.</p>
+
+      <div class="mapa com-lugares placa-embaixo mapa-celular" data-mapa>
+        <div class="mapa-palco" style="--ar:1112/1212;--ar-cel:390/1630">
+          <div class="mapa-arte" aria-hidden="true"><svg viewBox="0 0 1112 1212" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa.webp" width="1112" height="1212" preserveAspectRatio="none"/></svg></div>
+          <div class="mapa-arte mapa-arte-cel" aria-hidden="true"><svg viewBox="0 0 390 1630" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa-celular.webp" width="390" height="1630" preserveAspectRatio="none"/></svg></div>
+          <svg class="trilha" viewBox="0 0 1112 1212" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="t-base" d="M0 0"/><path class="t-luz" d="M0 0" pathLength="1"/></svg>
+          <ul class="atos-rot" aria-hidden="true"><li class="ato-rot" style="--x:14.39%;--y:4.62%;--cx:50.00%;--cy:3.19%"><b><span data-pt="Ato 1" data-en="Act 1">Ato 1</span></b><span class="ato-nome" data-pt="Largada" data-en="Start">Largada</span></li><li class="ato-rot" style="--x:70.32%;--y:28.55%;--cx:50.00%;--cy:30.80%"><b><span data-pt="Ato 2" data-en="Act 2">Ato 2</span></b><span class="ato-nome" data-pt="Equipe" data-en="Team">Equipe</span></li><li class="ato-rot" style="--x:18.88%;--y:52.48%;--cx:50.00%;--cy:47.98%"><b><span data-pt="Ato 3" data-en="Act 3">Ato 3</span></b><span class="ato-nome" data-pt="Pista" data-en="Track">Pista</span></li><li class="ato-rot" style="--x:81.12%;--y:76.40%;--cx:50.00%;--cy:75.58%"><b><span data-pt="Ato 4" data-en="Act 4">Ato 4</span></b><span class="ato-nome" data-pt="Chegada" data-en="Finish">Chegada</span></li></ul>
+          <ol class="nos" aria-label="Mundos" data-aria-pt="Mundos" data-aria-en="Worlds">
+          <li class="no-li" data-ato="1" style="--x:14.39%;--y:17.00%;--i:0;--cx:27.18%;--cy:9.45%">
+            <p class="no-ato"><span data-pt="Ato 1 · Largada" data-en="Act 1 · Start">Ato 1 · Largada</span></p>
+            <button type="button" class="no" data-mundo="1" aria-controls="placa" aria-pressed="true">
+              <span class="no-n" aria-hidden="true">01</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-01.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 1: " data-en="World 1: ">Mundo 1: </span></span><span data-pt="Largada" data-en="Start Line">Largada</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:38.13%;--y:17.00%;--i:1;--cx:72.82%;--cy:9.45%">
+            
+            <button type="button" class="no" data-mundo="2" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">02</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-02.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 2: " data-en="World 2: ">Mundo 2: </span></span><span data-pt="Sinais" data-en="Signals">Sinais</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:61.87%;--y:17.00%;--i:2;--cx:72.82%;--cy:19.88%">
+            
+            <button type="button" class="no" data-mundo="3" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">03</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-03.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 3: " data-en="World 3: ">Mundo 3: </span></span><span data-pt="Bagagem" data-en="Baggage">Bagagem</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:85.61%;--y:17.00%;--i:3;--cx:27.18%;--cy:19.88%">
+            
+            <button type="button" class="no" data-mundo="4" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">04</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-04.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 4: " data-en="World 4: ">Mundo 4: </span></span><span data-pt="Máquina" data-en="Machine">Máquina</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:70.32%;--y:40.92%;--i:4;--cx:27.18%;--cy:37.06%">
+            <p class="no-ato"><span data-pt="Ato 2 · Equipe" data-en="Act 2 · Team">Ato 2 · Equipe</span></p>
+            <button type="button" class="no" data-mundo="5" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">05</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-05.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 5: " data-en="World 5: ">Mundo 5: </span></span><span data-pt="Encaixe" data-en="Handshake">Encaixe</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:29.68%;--y:40.92%;--i:5;--cx:72.82%;--cy:37.06%">
+            
+            <button type="button" class="no" data-mundo="6" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">06</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-06.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 6: " data-en="World 6: ">Mundo 6: </span></span><span data-pt="Pane" data-en="Breakdown">Pane</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:18.88%;--y:64.85%;--i:6;--cx:72.82%;--cy:54.23%">
+            <p class="no-ato"><span data-pt="Ato 3 · Pista" data-en="Act 3 · Track">Ato 3 · Pista</span></p>
+            <button type="button" class="no" data-mundo="7" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">07</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-07.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 7: " data-en="World 7: ">Mundo 7: </span></span><span data-pt="Revezamento" data-en="Relay">Revezamento</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:50.00%;--y:64.85%;--i:7;--cx:27.18%;--cy:54.23%">
+            
+            <button type="button" class="no" data-mundo="8" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">08</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-08.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 8: " data-en="World 8: ">Mundo 8: </span></span><span data-pt="Bandeira vermelha" data-en="Red Flag">Bandeira vermelha</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:81.12%;--y:64.85%;--i:8;--cx:50.00%;--cy:64.66%">
+            
+            <button type="button" class="no" data-mundo="9" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">09</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-09.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 9: " data-en="World 9: ">Mundo 9: </span></span><span data-pt="Box" data-en="Pit Stop">Box</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:81.12%;--y:88.78%;--i:9;--cx:72.82%;--cy:81.84%">
+            <p class="no-ato"><span data-pt="Ato 4 · Chegada" data-en="Act 4 · Finish">Ato 4 · Chegada</span></p>
+            <button type="button" class="no" data-mundo="10" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">10</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-10.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 10: " data-en="World 10: ">Mundo 10: </span></span><span data-pt="Posto de controle" data-en="Checkpoint">Posto de controle</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:50.00%;--y:88.78%;--i:10;--cx:27.18%;--cy:81.84%">
+            
+            <button type="button" class="no" data-mundo="11" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">11</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-11.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 11: " data-en="World 11: ">Mundo 11: </span></span><span data-pt="Oficina" data-en="Workshop">Oficina</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:18.88%;--y:88.78%;--i:11;--cx:50.00%;--cy:92.27%">
+            
+            <button type="button" class="no" data-mundo="12" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">12</span><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-12.webp" width="120" height="140"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 12: " data-en="World 12: ">Mundo 12: </span></span><span data-pt="Chegada" data-en="Finish">Chegada</span></span>
+            </button>
+          </li>
+          </ol>
+        </div>
+        <div class="placa" id="placa" aria-live="polite">
+          <div class="placa-guia" aria-hidden="true"><div class="guia"><svg viewBox="0 0 450 490" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="450" height="490" preserveAspectRatio="none"/></svg></div><p class="balao"><span data-balao>01</span> / 12</p></div>
+          
+          <article class="m-det" id="mundo-01" data-mundo="1" aria-labelledby="mt-1">
+            <p class="m-ato"><span data-pt="Ato 1 · Largada" data-en="Act 1 · Start">Ato 1 · Largada</span></p>
+            <h3 id="mt-1"><span class="m-num"><span data-pt="Mundo 01" data-en="World 01">Mundo 01</span></span> <span data-pt="Largada" data-en="Start Line">Largada</span></h3>
+            <p class="m-comp" data-pt="Pacote, função main, variáveis, tipos, constantes, gofmt e comando go" data-en="Packages, the main function, variables, types, constants, gofmt and the go command">Pacote, função main, variáveis, tipos, constantes, gofmt e comando go</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Anunciar a largada com o número e o nome da equipe." data-en="Announce the start with the team’s number and name.">Anunciar a largada com o número e o nome da equipe.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Compilar, formatar e ler um erro de compilação." data-en="Compile, format and read a compile error.">Compilar, formatar e ler um erro de compilação.</span></p>
+          </article>
+          <article class="m-det" id="mundo-02" data-mundo="2" aria-labelledby="mt-2">
+            <p class="m-ato"><span data-pt="Ato 1 · Largada" data-en="Act 1 · Start">Ato 1 · Largada</span></p>
+            <h3 id="mt-2"><span class="m-num"><span data-pt="Mundo 02" data-en="World 02">Mundo 02</span></span> <span data-pt="Sinais" data-en="Signals">Sinais</span></h3>
+            <p class="m-comp" data-pt="Condições, switch, o laço for, funções com vários retornos e defer" data-en="Conditions, switch, the for loop, functions with multiple returns and defer">Condições, switch, o laço for, funções com vários retornos e defer</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Classificar os carros por tempo e categoria." data-en="Sort the cars by time and category.">Classificar os carros por tempo e categoria.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Escolher o limite certo do laço e dar nome ao que volta." data-en="Choose the right loop limit and name what comes back.">Escolher o limite certo do laço e dar nome ao que volta.</span></p>
+          </article>
+          <article class="m-det" id="mundo-03" data-mundo="3" aria-labelledby="mt-3">
+            <p class="m-ato"><span data-pt="Ato 1 · Largada" data-en="Act 1 · Start">Ato 1 · Largada</span></p>
+            <h3 id="mt-3"><span class="m-num"><span data-pt="Mundo 03" data-en="World 03">Mundo 03</span></span> <span data-pt="Bagagem" data-en="Baggage">Bagagem</span></h3>
+            <p class="m-comp" data-pt="Arrays, slices, capacidade, append, maps, textos e runas" data-en="Arrays, slices, capacity, append, maps, strings and runes">Arrays, slices, capacidade, append, maps, textos e runas</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Descobrir por que mudar uma lista alterou outra." data-en="Find out why changing one list altered another.">Descobrir por que mudar uma lista alterou outra.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Prever quando dois slices dividem os mesmos dados e copiar se preciso." data-en="Predict when two slices share the same data, and copy if needed.">Prever quando dois slices dividem os mesmos dados e copiar se preciso.</span></p>
+          </article>
+          <article class="m-det" id="mundo-04" data-mundo="4" aria-labelledby="mt-4">
+            <p class="m-ato"><span data-pt="Ato 1 · Largada" data-en="Act 1 · Start">Ato 1 · Largada</span></p>
+            <h3 id="mt-4"><span class="m-num"><span data-pt="Mundo 04" data-en="World 04">Mundo 04</span></span> <span data-pt="Máquina" data-en="Machine">Máquina</span></h3>
+            <p class="m-comp" data-pt="Structs, métodos, ponteiros, valor zero e composição" data-en="Structs, methods, pointers, zero values and composition">Structs, métodos, ponteiros, valor zero e composição</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Montar a ficha dos carros sem estado inválido." data-en="Build the car records with no invalid state.">Montar a ficha dos carros sem estado inválido.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Escolher entre valor e ponteiro, e dizer por quê." data-en="Choose between value and pointer, and say why.">Escolher entre valor e ponteiro, e dizer por quê.</span></p>
+          </article>
+          <article class="m-det" id="mundo-05" data-mundo="5" aria-labelledby="mt-5">
+            <p class="m-ato"><span data-pt="Ato 2 · Equipe" data-en="Act 2 · Team">Ato 2 · Equipe</span></p>
+            <h3 id="mt-5"><span class="m-num"><span data-pt="Mundo 05" data-en="World 05">Mundo 05</span></span> <span data-pt="Encaixe" data-en="Handshake">Encaixe</span></h3>
+            <p class="m-comp" data-pt="Interfaces pequenas, satisfação implícita, generics e quando não usar" data-en="Small interfaces, implicit satisfaction, generics and when not to use them">Interfaces pequenas, satisfação implícita, generics e quando não usar</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Trocar o rádio por outro sem reescrever o sistema." data-en="Swap the radio for another without rewriting the system.">Trocar o rádio por outro sem reescrever o sistema.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Definir a interface do lado de quem usa." data-en="Define the interface on the side that uses it.">Definir a interface do lado de quem usa.</span></p>
+          </article>
+          <article class="m-det" id="mundo-06" data-mundo="6" aria-labelledby="mt-6">
+            <p class="m-ato"><span data-pt="Ato 2 · Equipe" data-en="Act 2 · Team">Ato 2 · Equipe</span></p>
+            <h3 id="mt-6"><span class="m-num"><span data-pt="Mundo 06" data-en="World 06">Mundo 06</span></span> <span data-pt="Pane" data-en="Breakdown">Pane</span></h3>
+            <p class="m-comp" data-pt="Erros como valores, contexto do erro, errors.Is e errors.As, panic e recover" data-en="Errors as values, error context, errors.Is and errors.As, panic and recover">Erros como valores, contexto do erro, errors.Is e errors.As, panic e recover</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Registrar uma pane com informação para consertar." data-en="Report a breakdown with enough information to fix it.">Registrar uma pane com informação para consertar.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Nunca engolir um erro e preservar a causa." data-en="Never swallow an error, and keep its cause.">Nunca engolir um erro e preservar a causa.</span></p>
+          </article>
+          <article class="m-det" id="mundo-07" data-mundo="7" aria-labelledby="mt-7">
+            <p class="m-ato"><span data-pt="Ato 3 · Pista" data-en="Act 3 · Track">Ato 3 · Pista</span></p>
+            <h3 id="mt-7"><span class="m-num"><span data-pt="Mundo 07" data-en="World 07">Mundo 07</span></span> <span data-pt="Revezamento" data-en="Relay">Revezamento</span></h3>
+            <p class="m-comp" data-pt="Goroutines, channels, fechamento, select e WaitGroup" data-en="Goroutines, channels, closing, select and WaitGroup">Goroutines, channels, fechamento, select e WaitGroup</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Reunir os recados de vários postos." data-en="Gather the messages from several stops.">Reunir os recados de vários postos.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Garantir que toda mensagem chega e que o programa termina." data-en="Make sure every message arrives and the program ends.">Garantir que toda mensagem chega e que o programa termina.</span></p>
+          </article>
+          <article class="m-det" id="mundo-08" data-mundo="8" aria-labelledby="mt-8">
+            <p class="m-ato"><span data-pt="Ato 3 · Pista" data-en="Act 3 · Track">Ato 3 · Pista</span></p>
+            <h3 id="mt-8"><span class="m-num"><span data-pt="Mundo 08" data-en="World 08">Mundo 08</span></span> <span data-pt="Bandeira vermelha" data-en="Red Flag">Bandeira vermelha</span></h3>
+            <p class="m-comp" data-pt="Context, cancelamento, prazo, vazamento de goroutine e trabalho em grupo" data-en="Context, cancellation, deadlines, goroutine leaks and group work">Context, cancelamento, prazo, vazamento de goroutine e trabalho em grupo</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Interromper a prova sem deixar mensageiro esperando." data-en="Stop the race without leaving any messenger waiting.">Interromper a prova sem deixar mensageiro esperando.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Cancelar e provar que nenhuma goroutine sobrou." data-en="Cancel and prove that no goroutine is left behind.">Cancelar e provar que nenhuma goroutine sobrou.</span></p>
+          </article>
+          <article class="m-det" id="mundo-09" data-mundo="9" aria-labelledby="mt-9">
+            <p class="m-ato"><span data-pt="Ato 3 · Pista" data-en="Act 3 · Track">Ato 3 · Pista</span></p>
+            <h3 id="mt-9"><span class="m-num"><span data-pt="Mundo 09" data-en="World 09">Mundo 09</span></span> <span data-pt="Box" data-en="Pit Stop">Box</span></h3>
+            <p class="m-comp" data-pt="Mutex, corrida de dados, race detector, contador atômico, limite de trabalhadores e contrapressão" data-en="Mutex, data races, the race detector, atomic counters, worker limits and backpressure">Mutex, corrida de dados, race detector, contador atômico, limite de trabalhadores e contrapressão</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Contar voltas quando muitos carros passam juntos." data-en="Count laps when many cars pass together.">Contar voltas quando muitos carros passam juntos.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Contar certo em qualquer ordem e defender channel ou mutex." data-en="Count right in any order and justify a channel or a mutex.">Contar certo em qualquer ordem e defender channel ou mutex.</span></p>
+          </article>
+          <article class="m-det" id="mundo-10" data-mundo="10" aria-labelledby="mt-10">
+            <p class="m-ato"><span data-pt="Ato 4 · Chegada" data-en="Act 4 · Finish">Ato 4 · Chegada</span></p>
+            <h3 id="mt-10"><span class="m-num"><span data-pt="Mundo 10" data-en="World 10">Mundo 10</span></span> <span data-pt="Posto de controle" data-en="Checkpoint">Posto de controle</span></h3>
+            <p class="m-comp" data-pt="net/http, JSON, validação, prazos, logs e encerramento limpo" data-en="net/http, JSON, validation, deadlines, logs and graceful shutdown">net/http, JSON, validação, prazos, logs e encerramento limpo</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Abrir o posto de consulta de tempos." data-en="Open the stop where anyone can look up times.">Abrir o posto de consulta de tempos.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Recusar entrada ruim e concluir os pedidos em curso ao desligar." data-en="Refuse bad input and finish ongoing requests when shutting down.">Recusar entrada ruim e concluir os pedidos em curso ao desligar.</span></p>
+          </article>
+          <article class="m-det" id="mundo-11" data-mundo="11" aria-labelledby="mt-11">
+            <p class="m-ato"><span data-pt="Ato 4 · Chegada" data-en="Act 4 · Finish">Ato 4 · Chegada</span></p>
+            <h3 id="mt-11"><span class="m-num"><span data-pt="Mundo 11" data-en="World 11">Mundo 11</span></span> <span data-pt="Oficina" data-en="Workshop">Oficina</span></h3>
+            <p class="m-comp" data-pt="Módulos, dependências, testes em tabela, fuzzing, benchmark e pprof" data-en="Modules, dependencies, table-driven tests, fuzzing, benchmarks and pprof">Módulos, dependências, testes em tabela, fuzzing, benchmark e pprof</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Achar o trecho que atrasa a apuração." data-en="Find the part that slows down the results.">Achar o trecho que atrasa a apuração.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Medir a melhora e proteger o comportamento com teste." data-en="Measure the improvement and protect the behavior with a test.">Medir a melhora e proteger o comportamento com teste.</span></p>
+          </article>
+          <article class="m-det" id="mundo-12" data-mundo="12" aria-labelledby="mt-12">
+            <p class="m-ato"><span data-pt="Ato 4 · Chegada" data-en="Act 4 · Finish">Ato 4 · Chegada</span></p>
+            <h3 id="mt-12"><span class="m-num"><span data-pt="Mundo 12" data-en="World 12">Mundo 12</span></span> <span data-pt="Chegada" data-en="Finish">Chegada</span></h3>
+            <p class="m-comp" data-pt="Projeto final: uma ferramenta e um serviço, testados e entregues" data-en="Final project: a tool and a service, tested and delivered">Projeto final: uma ferramenta e um serviço, testados e entregues</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Entregar o sistema do rali e atender a uma mudança." data-en="Deliver the rally system and handle a change.">Entregar o sistema do rali e atender a uma mudança.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Apresentar código, testes, encerramento e instruções." data-en="Present code, tests, shutdown and instructions.">Apresentar código, testes, encerramento e instruções.</span></p>
+          </article>
+          <div class="placa-nav">
+            <button type="button" class="btn" data-passo="-1"><span data-pt="← Anterior" data-en="← Previous">← Anterior</span></button>
+            <button type="button" class="btn primario" data-passo="1"><span data-pt="Próximo →" data-en="Next →">Próximo →</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="missao" class="faixa f2">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 L90 30 L180 56 L270 30 L360 56 L450 30 L540 56 L630 30 L720 56 L810 30 L900 56 L990 30 L1080 56 L1170 30 L1260 56 L1350 30 L1440 56 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Ciclo de jogo" data-en="Game loop">Ciclo de jogo</span></small><span data-pt="Como funciona uma missão" data-en="How a mission works">Como funciona uma missão</span></h2>
+      <div class="ciclo-wrap"><svg class="ciclo-linha" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M10.0 30 30.0 70 50.0 30 70.0 70 90.0 30"/></svg><ol class="ciclo" style="--passos:5"><li class="revela"><span class="c-n">01</span><b data-pt="Ler" data-en="Read">Ler</b><span data-pt="O pedido do posto e o programa atual." data-en="The stop’s request and the current program.">O pedido do posto e o programa atual.</span></li><li class="revela"><span class="c-n">02</span><b data-pt="Prever" data-en="Predict">Prever</b><span data-pt="A saída, ou quem vai ficar esperando." data-en="The output, or who will be left waiting.">A saída, ou quem vai ficar esperando.</span></li><li class="revela"><span class="c-n">03</span><b data-pt="Escrever" data-en="Write">Escrever</b><span data-pt="Uma parte pequena, já no formato do gofmt." data-en="One small part, already in gofmt style.">Uma parte pequena, já no formato do gofmt.</span></li><li class="revela"><span class="c-n">04</span><b data-pt="Rodar" data-en="Run">Rodar</b><span data-pt="E olhar a pista, com uma faixa por goroutine." data-en="And watch the track, one lane per goroutine.">E olhar a pista, com uma faixa por goroutine.</span></li><li class="revela"><span class="c-n">05</span><b data-pt="Complicar" data-en="Stress">Complicar</b><span data-pt="Trocar a ordem, provocar falhas e mandar parar." data-en="Change the order, cause failures and ask it to stop.">Trocar a ordem, provocar falhas e mandar parar.</span></li></ol></div>
+
+      <div class="pg pg-rodadas" id="jogar" data-pergunta="rodadas">
+        <div class="pg-topo">
+          <p class="demo-tag"><span data-pt="Experimente uma missão" data-en="Try a mission">Experimente uma missão</span></p>
+          <h3 data-pt="A memória que só crescia" data-en="The memory that kept growing">A memória que só crescia</h3>
+          <p class="pg-convite" data-pt="O programa responde certo, mas a memória só cresce. Descubra por quê e conserte uma linha." data-en="The program gives the right answer, but memory keeps growing. Find out why and fix one line.">O programa responde certo, mas a memória só cresce. Descubra por quê e conserte uma linha.</p>
+        </div>
+        <div class="pg-fala"><div class="pg-guia" aria-hidden="true"><svg viewBox="0 0 450 490" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="450" height="490" preserveAspectRatio="none"/></svg></div><div class="pg-balao"><div role="status" data-certo-pt="Boa! Olhe a pista." data-certo-en="Nice! Look at the track." data-errado-pt="Ainda não. Leia o motivo e tente outra." data-errado-en="Not yet. Read why and try another." data-acabou-pt="Pronto: todo mundo voltou para casa." data-acabou-en="Done: everyone made it home."><p data-fala><span data-pt="Rápido para quê, e até quando?" data-en="Fast for what, and until when?">Rápido para quê, e até quando?</span></p><p class="so-leitor" data-fala-motivo><span data-pt="" data-en=""></span></p></div></div></div>
+        <div class="pg-rodada" data-rodada="1">
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Mesa da Madame Órix" data-en="Madame Órix’s desk">Mesa da Madame Órix</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><image href="img/arte/pista-1.webp" x="0" y="0" width="360" height="300"/><rect x="14" y="57" width="78" height="21" rx="3" fill="#fffaf0" /><text x="20" y="73" data-pt="Estação 1" data-en="Station 1" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#221512" >Estação 1</text><rect x="14" y="121" width="78" height="21" rx="3" fill="#fffaf0" /><text x="20" y="137" data-pt="Estação 2" data-en="Station 2" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#221512" >Estação 2</text><rect x="14" y="185" width="78" height="21" rx="3" fill="#fffaf0" /><text x="20" y="201" data-pt="Estação 3" data-en="Station 3" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#221512" >Estação 3</text><rect x="0" y="0" width="360" height="46" rx="0" fill="#fffaf0" /><text x="20" y="34" data-pt="Três mensageiros a caminho" data-en="Three messengers on their way" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#221512" >Três mensageiros a caminho</text><rect x="0" y="262" width="360" height="38" rx="0" fill="#fffaf0" /><text x="20" y="286" data-pt="O posto escuta uma vez só." data-en="The stop listens only once." text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#221512" >O posto escuta uma vez só.</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><image href="img/arte/pista-2.webp" x="0" y="0" width="360" height="300"/><rect x="14" y="57" width="78" height="21" rx="3" fill="#fffaf0" /><text x="20" y="73" data-pt="Estação 1" data-en="Station 1" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#221512" >Estação 1</text><rect x="98" y="57" width="138" height="21" rx="3" fill="#fffaf0" /><text x="104" y="73" data-pt="entregou e saiu" data-en="delivered and left" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#14525e" >entregou e saiu</text><rect x="14" y="121" width="78" height="21" rx="3" fill="#fffaf0" /><text x="20" y="137" data-pt="Estação 2" data-en="Station 2" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#221512" >Estação 2</text><rect x="98" y="121" width="84" height="21" rx="3" fill="#fffaf0" /><text x="104" y="137" data-pt="esperando" data-en="waiting" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#9a3420" >esperando</text><rect x="14" y="185" width="78" height="21" rx="3" fill="#fffaf0" /><text x="20" y="201" data-pt="Estação 3" data-en="Station 3" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#221512" >Estação 3</text><rect x="98" y="185" width="84" height="21" rx="3" fill="#fffaf0" /><text x="104" y="201" data-pt="esperando" data-en="waiting" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#9a3420" >esperando</text><rect x="0" y="0" width="360" height="46" rx="0" fill="#fffaf0" /><text x="20" y="34" data-pt="Uma entrega, dois parados" data-en="One delivery, two stuck" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#221512" >Uma entrega, dois parados</text><rect x="0" y="262" width="360" height="38" rx="0" fill="#fffaf0" /><text x="20" y="286" data-pt="O posto já foi embora." data-en="The stop has already gone." text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#221512" >O posto já foi embora.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="Três suricatos levam a pergunta, cada um a uma estação. No rádio, só dá para entregar o recado quando alguém está escutando. O posto escuta uma vez e vai embora." data-en="Three meerkats take the question, each to one station. On the radio, a message only goes through while someone is listening. The stop listens once and leaves.">Três suricatos levam a pergunta, cada um a uma estação. No rádio, só dá para entregar o recado quando alguém está escutando. O posto escuta uma vez e vai embora.</p><p class="pg-depois" data-pt="O primeiro entregou. Os outros dois estão com o recado na mão, à espera de alguém que não vai voltar." data-en="The first one delivered. The other two are holding their messages, waiting for someone who won’t come back.">O primeiro entregou. Os outros dois estão com o recado na mão, à espera de alguém que não vai voltar.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 1 de 3" data-en="Step 1 of 3">Etapa 1 de 3</span></span> <span data-pt="O que acontece com os outros dois suricatos?" data-en="What happens to the other two meerkats?">O que acontece com os outros dois suricatos?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Para entregar, alguém precisa escutar. O posto só escutou uma vez." data-diz-en="To deliver, someone has to be listening. The stop listened only once."><span data-pt="Entregam o recado e vão embora" data-en="They deliver and leave">Entregam o recado e vão embora</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Para entregar, alguém precisa escutar. O posto só escutou uma vez." data-en="To deliver, someone has to be listening. The stop listened only once.">Para entregar, alguém precisa escutar. O posto só escutou uma vez.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Em Go, uma goroutine não termina porque a função que a criou terminou." data-diz-en="In Go, a goroutine doesn’t end because the function that started it did."><span data-pt="Somem quando a função termina" data-en="They vanish when the function ends">Somem quando a função termina</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Em Go, uma goroutine não termina porque a função que a criou terminou." data-en="In Go, a goroutine doesn’t end because the function that started it did.">Em Go, uma goroutine não termina porque a função que a criou terminou.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. Num channel sem espaço, quem envia espera até alguém receber." data-diz-en="That’s it. On a channel with no room, the sender waits until someone receives."><span data-pt="Ficam parados, esperando" data-en="They stand there, waiting">Ficam parados, esperando</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. Num channel sem espaço, quem envia espera até alguém receber." data-en="That’s it. On a channel with no room, the sender waits until someone receives.">Isso. Num channel sem espaço, quem envia espera até alguém receber.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="2" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Mesa da Madame Órix" data-en="Madame Órix’s desk">Mesa da Madame Órix</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><text x="20" y="34" data-pt="A cada consulta, mais dois" data-en="With each query, two more" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#221512" >A cada consulta, mais dois</text><text x="20" y="84" data-pt="1 consulta" data-en="1 query" text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#221512" >1 consulta</text><image href="img/arte/mensageiro.webp" x="156.76" y="49.6" width="39.96" height="47.36"/><image href="img/arte/mensageiro.webp" x="185.76" y="49.6" width="39.96" height="47.36"/><text x="20" y="146" data-pt="2 consultas" data-en="2 queries" text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#221512" >2 consultas</text><image href="img/arte/mensageiro.webp" x="156.76" y="111.6" width="39.96" height="47.36"/><image href="img/arte/mensageiro.webp" x="185.76" y="111.6" width="39.96" height="47.36"/><image href="img/arte/mensageiro.webp" x="214.76" y="111.6" width="39.96" height="47.36"/><image href="img/arte/mensageiro.webp" x="243.76" y="111.6" width="39.96" height="47.36"/><text x="20" y="208" data-pt="3 consultas" data-en="3 queries" text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#221512" >3 consultas</text><image href="img/arte/mensageiro.webp" x="156.76" y="173.6" width="39.96" height="47.36"/><image href="img/arte/mensageiro.webp" x="185.76" y="173.6" width="39.96" height="47.36"/><image href="img/arte/mensageiro.webp" x="214.76" y="173.6" width="39.96" height="47.36"/><image href="img/arte/mensageiro.webp" x="243.76" y="173.6" width="39.96" height="47.36"/><image href="img/arte/mensageiro.webp" x="272.76" y="173.6" width="39.96" height="47.36"/><image href="img/arte/mensageiro.webp" x="301.76" y="173.6" width="39.96" height="47.36"/><text x="20" y="276" data-pt="100 consultas: quantos?" data-en="100 queries: how many?" text-anchor="start" font-family="inherit" font-weight="700" font-size="17" fill="#9a3420" >100 consultas: quantos?</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><text x="20" y="34" data-pt="Goroutines paradas" data-en="Stuck goroutines" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#221512" >Goroutines paradas</text><path d="M46 60V232H340" fill="none" stroke="#221512" stroke-width="2.4"/><path d="M46 232L320 84" stroke="#9a3420" stroke-width="5" stroke-linecap="round"/><ellipse cx="320" cy="84" rx="7" ry="7" fill="#9a3420" transform="rotate(0 320 84)" /><text x="306" y="74" data-pt="200" data-en="200" text-anchor="end" font-family="inherit" font-weight="700" font-size="22" fill="#9a3420" >200</text><text x="46" y="254" data-pt="0" data-en="0" text-anchor="middle" font-family="inherit" font-weight="400" font-size="15" fill="#221512" >0</text><text x="340" y="254" data-pt="100 consultas" data-en="100 queries" text-anchor="end" font-family="inherit" font-weight="400" font-size="15" fill="#221512" >100 consultas</text><text x="20" y="284" data-pt="2 por consulta × 100 = 200" data-en="2 per query × 100 = 200" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#221512" >2 por consulta × 100 = 200</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="Cada consulta cria três suricatos, e só um consegue entregar. O posto repete a consulta 100 vezes." data-en="Each query creates three meerkats, and only one gets to deliver. The stop repeats the query 100 times.">Cada consulta cria três suricatos, e só um consegue entregar. O posto repete a consulta 100 vezes.</p><p class="pg-depois" data-pt="São 2 parados por consulta × 100 = 200 goroutines. Cada uma ocupa memória, e o Go não as encerra sozinho." data-en="That is 2 stuck per query × 100 = 200 goroutines. Each one takes up memory, and Go won’t end them on its own.">São 2 parados por consulta × 100 = 200 goroutines. Cada uma ocupa memória, e o Go não as encerra sozinho.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 2 de 3" data-en="Step 2 of 3">Etapa 2 de 3</span></span> <span data-pt="Depois de 100 consultas, quantos ficaram esperando?" data-en="After 100 queries, how many are left waiting?">Depois de 100 consultas, quantos ficaram esperando?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="O coletor de lixo cuida de memória sem uso. Uma goroutine parada não é encerrada por ele." data-diz-en="The garbage collector handles unused memory. It doesn’t end a stuck goroutine."><span data-pt="Nenhum: o Go limpa sozinho" data-en="None: Go cleans up on its own">Nenhum: o Go limpa sozinho</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="O coletor de lixo cuida de memória sem uso. Uma goroutine parada não é encerrada por ele." data-en="The garbage collector handles unused memory. It doesn’t end a stuck goroutine.">O coletor de lixo cuida de memória sem uso. Uma goroutine parada não é encerrada por ele.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Esses são os de uma consulta só. Foram 100." data-diz-en="Those are from a single query. There were 100."><span data-pt="2" data-en="2">2</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Esses são os de uma consulta só. Foram 100." data-en="Those are from a single query. There were 100.">Esses são os de uma consulta só. Foram 100.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. É o que se chama de vazamento de goroutine." data-diz-en="That’s it. This is called a goroutine leak."><span data-pt="200" data-en="200">200</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. É o que se chama de vazamento de goroutine." data-en="That’s it. This is called a goroutine leak.">Isso. É o que se chama de vazamento de goroutine.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="3" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Mesa da Madame Órix" data-en="Madame Órix’s desk">Mesa da Madame Órix</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><text x="20" y="34" data-pt="O channel do posto, em Go" data-en="The stop’s channel, in Go" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#221512" >O channel do posto, em Go</text><text x="18" y="74" data-pt="respostas := make(chan string)" data-en="answers := make(chan string)" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="13.6" fill="#221512" xml:space="preserve">respostas := make(chan string)</text><text x="18" y="98" data-pt="for _, p := range estacoes {" data-en="for _, p := range stations {" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#221512" xml:space="preserve">for _, p := range estacoes {</text><text x="18" y="122" data-pt="    go func() {" data-en="    go func() {" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#221512" xml:space="preserve">    go func() {</text><text x="18" y="146" data-pt="        respostas &lt;- perguntar(p)" data-en="        answers &lt;- ask(p)" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#221512" xml:space="preserve">        respostas &lt;- perguntar(p)</text><text x="18" y="170" data-pt="    }()" data-en="    }()" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#221512" xml:space="preserve">    }()</text><text x="18" y="194" data-pt="}" data-en="}" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#221512" xml:space="preserve">}</text><text x="18" y="218" data-pt="return &lt;-respostas" data-en="return &lt;-answers" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#221512" xml:space="preserve">return &lt;-respostas</text><text x="20" y="268" data-pt="Sem espaço: só entrega se alguém escutar." data-en="No room: delivers only if someone listens." text-anchor="start" font-family="inherit" font-weight="700" font-size="14.6" fill="#9a3420" >Sem espaço: só entrega se alguém escutar.</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><text x="20" y="34" data-pt="Um lugar para cada recado" data-en="A slot for each message" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#221512" >Um lugar para cada recado</text><text x="18" y="70" data-pt="respostas := make(chan string," data-en="answers := make(chan string," text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="13.6" fill="#221512" xml:space="preserve">respostas := make(chan string,</text><text x="18" y="94" data-pt="    len(estacoes))" data-en="    len(stations))" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="13.6" fill="#221512" xml:space="preserve">    len(estacoes))</text><rect x="20" y="122" width="62" height="44" rx="3" fill="#eed9ae" stroke="#14525e" stroke-width="2.6"/><g transform="translate(51 145) rotate(0) scale(1.5 1.5)"><rect x="-9" y="-7" width="18" height="13" rx="1" fill="#fff" stroke="#14525e" stroke-width="2"/><path d="M-9 -7l9 7l9 -7" fill="none" stroke="#14525e" stroke-width="2"/></g><rect x="92" y="122" width="62" height="44" rx="3" fill="#eed9ae" stroke="#14525e" stroke-width="2.6"/><g transform="translate(123 145) rotate(0) scale(1.5 1.5)"><rect x="-9" y="-7" width="18" height="13" rx="1" fill="#fff" stroke="#14525e" stroke-width="2"/><path d="M-9 -7l9 7l9 -7" fill="none" stroke="#14525e" stroke-width="2"/></g><rect x="164" y="122" width="62" height="44" rx="3" fill="#eed9ae" stroke="#14525e" stroke-width="2.6"/><g transform="translate(195 145) rotate(0) scale(1.5 1.5)"><rect x="-9" y="-7" width="18" height="13" rx="1" fill="#fff" stroke="#14525e" stroke-width="2"/><path d="M-9 -7l9 7l9 -7" fill="none" stroke="#14525e" stroke-width="2"/></g><text x="20" y="204" data-pt="Depois de 100 consultas:" data-en="After 100 queries:" text-anchor="start" font-family="inherit" font-weight="400" font-size="15.5" fill="#221512" >Depois de 100 consultas:</text><text x="20" y="244" data-pt="0 esperando" data-en="0 waiting" text-anchor="start" font-family="inherit" font-weight="700" font-size="30" fill="#14525e" >0 esperando</text><text x="20" y="282" data-pt="Quem entrega vai embora." data-en="Whoever delivers can leave." text-anchor="start" font-family="inherit" font-weight="400" font-size="15" fill="#221512" >Quem entrega vai embora.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="O channel é o rádio: por ele passam os recados. A primeira linha do código cria esse rádio. Falta mudar uma coisa para que os três consigam entregar e ir embora." data-en="The channel is the radio: messages travel through it. The first line of the code creates that radio. One change is needed so that all three can deliver and leave.">O channel é o rádio: por ele passam os recados. A primeira linha do código cria esse rádio. Falta mudar uma coisa para que os três consigam entregar e ir embora.</p><p class="pg-depois" data-pt="Agora há um lugar para cada recado. Os três entregam e vão embora, mesmo que o posto só leia o primeiro." data-en="Now there is a slot for each message. All three deliver and leave, even if the stop reads only the first.">Agora há um lugar para cada recado. Os três entregam e vão embora, mesmo que o posto só leia o primeiro.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 3 de 3" data-en="Step 3 of 3">Etapa 3 de 3</span></span> <span data-pt="Qual mudança resolve?" data-en="Which change fixes it?">Qual mudança resolve?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. Com espaço para todos, ninguém precisa esperar para entregar." data-diz-en="That’s it. With room for everyone, nobody has to wait to deliver."><span data-pt="Dar ao channel um lugar por estação" data-en="Give the channel one slot per station">Dar ao channel um lugar por estação</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. Com espaço para todos, ninguém precisa esperar para entregar." data-en="That’s it. With room for everyone, nobody has to wait to deliver.">Isso. Com espaço para todos, ninguém precisa esperar para entregar.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Quem enviasse depois causaria um panic: enviar num channel fechado derruba o programa." data-diz-en="Anyone sending after that would cause a panic: sending on a closed channel crashes the program."><span data-pt="Fechar o channel depois da primeira resposta" data-en="Close the channel after the first answer">Fechar o channel depois da primeira resposta</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Quem enviasse depois causaria um panic: enviar num channel fechado derruba o programa." data-en="Anyone sending after that would cause a panic: sending on a closed channel crashes the program.">Quem enviasse depois causaria um panic: enviar num channel fechado derruba o programa.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Esperar não é escutar. Os dois continuariam com o recado na mão." data-diz-en="Waiting is not listening. The two would still be holding their messages."><span data-pt="Esperar 5 segundos antes de sair" data-en="Wait 5 seconds before leaving">Esperar 5 segundos antes de sair</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Esperar não é escutar. Os dois continuariam com o recado na mão." data-en="Waiting is not listening. The two would still be holding their messages.">Esperar não é escutar. Os dois continuariam com o recado na mão.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-fim" data-fim hidden>
+            <div class="pg-amigo" aria-hidden="true"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-orix.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+            
+            <h4 data-pt="Ninguém ficou para trás" data-en="Nobody left behind">Ninguém ficou para trás</h4>
+            <p data-pt="Você previu a espera, contou o vazamento e deu espaço ao channel. No jogo, você ainda usa context para avisar as estações atrasadas que podem parar." data-en="You predicted the wait, counted the leak and gave the channel room. In the game, you also use context to tell the late stations they can stop.">Você previu a espera, contou o vazamento e deu espaço ao channel. No jogo, você ainda usa context para avisar as estações atrasadas que podem parar.</p>
+            <button type="button" class="btn contorno" data-denovo><span data-pt="Jogar de novo" data-en="Play again">Jogar de novo</span></button>
+          </div>
+        <noscript><p>Para jogar aqui, ligue o JavaScript do navegador.</p></noscript>
+      </div>
+      <details class="pg-mais"><summary><span data-pt="Como essa missão funciona no jogo" data-en="How this mission works in the game">Como essa missão funciona no jogo</span></summary>
+          <ol class="demo-linha">
+            <li><h4 data-pt="A situação" data-en="The situation">A situação</h4><p data-pt="O posto pergunta o tempo a três estações e fica com a primeira resposta. Funciona, mas a cada hora o programa ocupa mais memória." data-en="The stop asks three stations for the time and keeps the first answer. It works, but every hour the program takes up more memory.">O posto pergunta o tempo a três estações e fica com a primeira resposta. Funciona, mas a cada hora o programa ocupa mais memória.</p></li>
+            <li><h4 data-pt="O que você faz" data-en="What you do">O que você faz</h4><p data-pt="Você prevê o que acontece com as respostas que ninguém lê, olha a pista, descarta a explicação fácil e muda uma linha do código." data-en="You predict what happens to the answers nobody reads, watch the track, rule out the easy explanation and change one line of code.">Você prevê o que acontece com as respostas que ninguém lê, olha a pista, descarta a explicação fácil e muda uma linha do código.</p></li>
+            <li class="ok"><h4 data-pt="Como sabe que acertou" data-en="How you know you got it">Como sabe que acertou</h4><p data-pt="Depois de 100 consultas, o número de goroutines volta ao inicial, e você explica por que o programa parecia certo." data-en="After 100 queries, the number of goroutines goes back to where it started, and you explain why the program looked right.">Depois de 100 consultas, o número de goroutines volta ao inicial, e você explica por que o programa parecia certo.</p></li>
+            <li><h4 data-pt="E se mudar?" data-en="What if it changes?">E se mudar?</h4><p data-pt="E se quem recebe usar for resposta := range respostas e nunca terminar? Dar mais espaço ao channel não resolve: falta alguém fechá-lo, e só depois do último envio." data-en="What if the receiver uses for answer := range answers and never finishes? More room in the channel won’t help: someone needs to close it, and only after the last send.">E se quem recebe usar for resposta := range respostas e nunca terminar? Dar mais espaço ao channel não resolve: falta alguém fechá-lo, e só depois do último envio.</p></li>
+          </ol>
+      </details>
+    </div>
+  </section>
+
+  <section id="personagens" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 L90 30 L180 56 L270 30 L360 56 L450 30 L540 56 L630 30 L720 56 L810 30 L900 56 L990 30 L1080 56 L1170 30 L1260 56 L1350 30 L1440 56 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Personagens" data-en="Characters">Personagens</span></small><span data-pt="Quem está no rali" data-en="Who is at the rally">Quem está no rali</span></h2>
+      <div class="palco">
+        <div class="palco-arte" aria-hidden="true"><svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ></svg></div>
+        <ul class="pers"><li class="revela" style="--c:#9a3420">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-cheetah.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Cheetah</h3><p class="p-papel" data-pt="Guia · guepardo" data-en="Guide · cheetah">Guia · guepardo</p><p class="p-desc" data-pt="Corre muito por pouco tempo e depois precisa descansar. Por isso pergunta: rápido para quê, e até quando?" data-en="Runs very fast for a short time and then needs to rest. That’s why Cheetah asks: fast for what, and until when?">Corre muito por pouco tempo e depois precisa descansar. Por isso pergunta: rápido para quê, e até quando?</p>
+        </li><li class="revela" style="--c:#9a3420">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-orix.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Madame Órix</h3><p class="p-papel" data-pt="Cronometrista · órix⁠-⁠do⁠-⁠cabo" data-en="Timekeeper · gemsbok">Cronometrista · órix⁠-⁠do⁠-⁠cabo</p><p class="p-desc" data-pt="Não aceita tempo sem unidade nem erro ignorado. Se algo falhou, ela quer saber onde e por quê." data-en="She accepts no time without a unit and no ignored error. If something failed, she wants to know where and why.">Não aceita tempo sem unidade nem erro ignorado. Se algo falhou, ela quer saber onde e por quê.</p>
+        </li><li class="revela" style="--c:#9a3420">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-suricatos.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Suricatos do Rádio</h3><p class="p-papel" data-pt="Mensageiros · suricatos" data-en="Messengers · meerkats">Mensageiros · suricatos</p><p class="p-desc" data-pt="São muitos, iguais, e falam ao mesmo tempo, como as goroutines. Quando ninguém os escuta, ficam parados esperando." data-en="There are many of them, all alike, talking at the same time, like goroutines. When nobody listens, they stand there waiting.">São muitos, iguais, e falam ao mesmo tempo, como as goroutines. Quando ninguém os escuta, ficam parados esperando.</p>
+        </li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projeto" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 L90 30 L180 56 L270 30 L360 56 L450 30 L540 56 L630 30 L720 56 L810 30 L900 56 L990 30 L1080 56 L1170 30 L1260 56 L1350 30 L1440 56 V80Z"/></svg>
+    <div class="wrap final">
+      <div class="revela">
+        <h2><small><span data-pt="Projeto final" data-en="Final project">Projeto final</span></small><span data-pt="O sistema do rali" data-en="The rally system">O sistema do rali</span></h2>
+        <p data-pt="Você constrói uma ferramenta de linha de comando e um pequeno serviço HTTP sobre o mesmo pacote: leitura de dados, regras, consulta concorrente com limite e prazo, testes, medição e encerramento limpo. No meio, o rali muda uma regra de pontuação. O tema pode ser outro, se tiver um trabalho que valha fazer em paralelo e a prova disso. O projeto sai como um módulo Go comum." data-en="You build a command-line tool and a small HTTP service on top of the same package: data reading, rules, concurrent queries with a limit and a deadline, tests, measurements and a clean shutdown. Halfway through, the rally changes a scoring rule. You can pick another theme, as long as it has work worth doing in parallel and proof of it. The project is exported as a regular Go module.">Você constrói uma ferramenta de linha de comando e um pequeno serviço HTTP sobre o mesmo pacote: leitura de dados, regras, consulta concorrente com limite e prazo, testes, medição e encerramento limpo. No meio, o rali muda uma regra de pontuação. O tema pode ser outro, se tiver um trabalho que valha fazer em paralelo e a prova disso. O projeto sai como um módulo Go comum.</p>
+        <ul class="rubrica"><li class="revela" style="--peso:30"><b data-pt="Código" data-en="Code">Código</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">30%</span><span class="r-ev" data-pt="Claro, com tipos certos e erros tratados." data-en="Clear, with the right types and handled errors.">Claro, com tipos certos e erros tratados.</span></li><li class="revela" style="--peso:30"><b data-pt="Concorrência" data-en="Concurrency">Concorrência</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">30%</span><span class="r-ev" data-pt="Correta, limitada e encerrada." data-en="Correct, limited and shut down.">Correta, limitada e encerrada.</span></li><li class="revela" style="--peso:25"><b data-pt="Testes" data-en="Tests">Testes</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">25%</span><span class="r-ev" data-pt="E medições que sustentam as escolhas." data-en="And measurements that back up the choices.">E medições que sustentam as escolhas.</span></li><li class="revela" style="--peso:15"><b data-pt="Simplicidade" data-en="Simplicity">Simplicidade</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">15%</span><span class="r-ev" data-pt="Instruções claras e decisões defendidas." data-en="Clear instructions and justified decisions.">Instruções claras e decisões defendidas.</span></li></ul>
+        <p class="nota" data-pt="Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre." data-en="Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate.">Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.</p>
+      </div>
+      <div class="revela mvp">
+        <h2><small><span data-pt="Primeira versão" data-en="First version">Primeira versão</span></small><span data-pt="Por onde o jogo começa" data-en="Where the game starts">Por onde o jogo começa</span></h2>
+        <p data-pt="O primeiro recorte traz os mundos 1 a 6, da primeira linha ao tratamento de erros, com código rodando de verdade." data-en="The first slice brings worlds 1 to 6, from the first line to error handling, with code that really runs.">O primeiro recorte traz os mundos 1 a 6, da primeira linha ao tratamento de erros, com código rodando de verdade.</p>
+        <ul class="chips"><li><span data-pt="Largada" data-en="Start Line">Largada</span></li><li><span data-pt="Sinais" data-en="Signals">Sinais</span></li><li><span data-pt="Bagagem" data-en="Baggage">Bagagem</span></li><li><span data-pt="Máquina" data-en="Machine">Máquina</span></li><li><span data-pt="Encaixe" data-en="Handshake">Encaixe</span></li><li><span data-pt="Pane" data-en="Breakdown">Pane</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="principios" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 L90 30 L180 56 L270 30 L360 56 L450 30 L540 56 L630 30 L720 56 L810 30 L900 56 L990 30 L1080 56 L1170 30 L1260 56 L1350 30 L1440 56 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Princípios" data-en="Principles">Princípios</span></small><span data-pt="Rápido não basta: tem que terminar" data-en="Fast is not enough: it has to finish">Rápido não basta: tem que terminar</span></h2>
+      <ul class="princ"><li class="revela"><span class="pr-n" aria-hidden="true">01</span><b data-pt="A pista mostra uma ordem possível" data-en="The track shows one possible order">A pista mostra uma ordem possível</b><span data-pt="Um botão procura outra ordem em que o programa falhe, para ninguém confiar na sorte." data-en="A button looks for another order in which the program fails, so nobody relies on luck.">Um botão procura outra ordem em que o programa falhe, para ninguém confiar na sorte.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">02</span><b data-pt="Concorrência é organização" data-en="Concurrency is organization">Concorrência é organização</b><span data-pt="Fazer várias coisas ao mesmo tempo nem sempre deixa o programa mais rápido. Você mede antes de dizer." data-en="Doing many things at once doesn’t always make a program faster. You measure before you say so.">Fazer várias coisas ao mesmo tempo nem sempre deixa o programa mais rápido. Você mede antes de dizer.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">03</span><b data-pt="O simples também vence" data-en="Simple wins too">O simples também vence</b><span data-pt="Há missões em que o certo é tirar a concorrência que não ajuda." data-en="In some missions, the right move is to remove concurrency that doesn’t help.">Há missões em que o certo é tirar a concorrência que não ajuda.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">04</span><b data-pt="Mensagem original, com explicação" data-en="Original message, explained">Mensagem original, com explicação</b><span data-pt="O que a ferramenta go disser aparece inteiro, com o sentido ao lado." data-en="Whatever the go tool says appears in full, with its meaning beside it.">O que a ferramenta go disser aparece inteiro, com o sentido ao lado.</span></li></ul>
+      <div class="enquanto">
+        <div><h3 data-pt="Quer começar hoje?" data-en="Want to start today?">Quer começar hoje?</h3><p data-pt="O Ant.api já está no ar e é gratuito: aprenda back-end e APIs, o assunto do posto 10 deste rali." data-en="Ant.api is already live and free: learn back-end and APIs, the subject of stop 10 in this rally.">O Ant.api já está no ar e é gratuito: aprenda back-end e APIs, o assunto do posto 10 deste rali.</p></div>
+        <a class="btn primario" href="/ant-api/"><span data-pt="Jogar o Ant.api" data-en="Play Ant.api">Jogar o Ant.api</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 L90 30 L180 56 L270 30 L360 56 L450 30 L540 56 L630 30 L720 56 L810 30 L900 56 L990 30 L1080 56 L1170 30 L1260 56 L1350 30 L1440 56 V80Z"/></svg>
+  <div class="wrap rodape-in">
+    <div class="rodape-guia" aria-hidden="true"><svg viewBox="0 0 450 490" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="450" height="490" preserveAspectRatio="none"/></svg></div>
+    <div>
+    <p><a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="28" height="28"><span>Cheetah<b>.go</b></span></a></p>
+    <p data-pt="Cheetah.go é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar." data-en="Cheetah.go is a proposal for the next batch of Code Fauna, a free and open source collection of games to learn technology. The game is still being designed, with no release date: this syllabus may change.">Cheetah.go é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar.</p>
+    <p class="links"><a href="/code-fauna/"><span data-pt="Todos os jogos da Code Fauna" data-en="All Code Fauna games">Todos os jogos da Code Fauna</span></a><a href="/code-fauna/privacidade/"><span data-pt="Privacidade" data-en="Privacy">Privacidade</span></a><a href="/code-fauna/termos/"><span data-pt="Termos de uso" data-en="Terms of use">Termos de uso</span></a></p>
+    <p class="licenca" data-pt="Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0." data-en="Code under AGPL-3.0, content and art under CC BY-NC-SA 4.0.">Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0.</p><p class="licenca" data-pt="Go é uma marca do Google; este é um projeto independente. O guepardo é o animal terrestre mais veloz em distâncias curtas e perdeu a maior parte do território onde vivia." data-en="Go is a trademark of Google; this is an independent project. The cheetah is the fastest land animal over short distances and has lost most of the land where it used to live.">Go é uma marca do Google; este é um projeto independente. O guepardo é o animal terrestre mais veloz em distâncias curtas e perdeu a maior parte do território onde vivia.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js?v=1"></script>
+</body>
+</html>

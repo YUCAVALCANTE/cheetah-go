@@ -1,0 +1,16 @@
+{
+  "name": "Cheetah.go · Code Fauna",
+  "short_name": "Cheetah.go",
+  "start_url": "/cheetah-go/",
+  "scope": "/cheetah-go/",
+  "display": "standalone",
+  "background_color": "#f6e7c8",
+  "theme_color": "#f6e7c8",
+  "icons": [
+    {
+      "src": "img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
