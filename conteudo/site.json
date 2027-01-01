@@ -1,0 +1,800 @@
+{
+ "slug": "cheetah-go",
+ "nome": "Cheetah.go",
+ "base": "Cheetah",
+ "sufixo": ".go",
+ "slogan": "Start small. Run many. Finish clean.",
+ "slogan_par": {
+  "pt": "Comece pequeno. Rode muitos. Termine limpo.",
+  "en": "Start small. Run many. Finish clean."
+ },
+ "versao_css": 1,
+ "widget": {
+  "tipo": "terminal",
+  "titulo": {
+   "pt": "",
+   "en": ""
+  },
+  "linhas": []
+ },
+ "situacao": {
+  "pt": "Próxima leva da Code Fauna, ainda sem número",
+  "en": "Next batch of Code Fauna, no number yet"
+ },
+ "esquema": "light",
+ "cores": {
+  "fundo": "#f6e7c8"
+ },
+ "nivel": "Intermediário",
+ "fontes": {
+  "google": "family=Limelight&family=Josefin+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700"
+ },
+ "capa_txt": "Um jogo para aprender Go (Golang): goroutines, channels, context e HTTP.",
+ "seo": {
+  "titulo": {
+   "pt": "Curso de Go (Golang) grátis em jogo: goroutines, channels, context e HTTP · Cheetah.go",
+   "en": "Free Go (Golang) course as a game: goroutines, channels, context and HTTP · Cheetah.go"
+  },
+  "desc": {
+   "pt": "Ementa de um jogo grátis para aprender Go (Golang): slices, structs, interfaces, erros, goroutines, channels, context, mutex, net/http, testes e pprof. Em desenho, em português e inglês.",
+   "en": "Syllabus of a free game to learn Go (Golang): slices, structs, interfaces, errors, goroutines, channels, context, mutex, net/http, tests and pprof. In design, in Portuguese and English."
+  },
+  "ensina": [
+   "Go",
+   "Golang",
+   "goroutines",
+   "channels",
+   "select",
+   "context",
+   "sync.Mutex",
+   "WaitGroup",
+   "concorrência",
+   "slices e maps",
+   "structs e métodos",
+   "interfaces",
+   "generics",
+   "tratamento de erros",
+   "net/http",
+   "JSON",
+   "table-driven tests",
+   "fuzzing",
+   "pprof",
+   "race detector",
+   "ferramentas de linha de comando"
+  ]
+ },
+ "hero": {
+  "botao": {
+   "pt": "Ver a ementa",
+   "en": "See the syllabus"
+  },
+  "kicker": {
+   "pt": "Go (Golang) e concorrência",
+   "en": "Go (Golang) and concurrency"
+  },
+  "lead": {
+   "pt": "O Grande Rali das Dunas perdeu o sistema de mensagens. Com o guepardo Cheetah, você aprende Go do primeiro programa às goroutines, channels e context, e entrega um serviço HTTP que atende muita gente e sabe parar.",
+   "en": "The Great Dune Rally has lost its messaging system. With Cheetah, you learn Go from the first program to goroutines, channels and context, and deliver an HTTP service that handles a crowd and knows when to stop."
+  }
+ },
+ "sobre": {
+  "texto": {
+   "pt": "Cheetah.go é um jogo para aprender Go (Golang) e programação concorrente: goroutines, channels, select, context, mutex, net/http e pprof. A linguagem é pequena, e por isso cabe inteira no curso.",
+   "en": "Cheetah.go is a game to learn Go (Golang) and concurrent programming: goroutines, channels, select, context, mutex, net/http and pprof. The language is small, so the whole of it fits in the course."
+  },
+  "publico": {
+   "pt": "Quem já programa um pouco e quer uma linguagem enxuta para serviços e ferramentas: pessoas de back-end, infraestrutura e dados. Pede lógica básica em qualquer linguagem.",
+   "en": "People who already code a little and want a lean language for services and tools: back-end, infrastructure and data folks. It asks for basic logic in any language."
+  },
+  "lugar": {
+   "pt": "Trilha sugerida: Programação. Combina com Hermit.rs, em que você cuida da memória, e com Ant.api, que se aprofunda no projeto de APIs.",
+   "en": "Suggested track: Programming. It pairs with Hermit.rs, where you take care of memory, and with Ant.api, which goes deeper into API design."
+  }
+ },
+ "jornada": {
+  "titulo": {
+   "pt": "O rali, em doze postos",
+   "en": "The rally, in twelve stops"
+  },
+  "texto": {
+   "pt": "Cada posto cola um cartaz no muro e pede um programa, que continua em uso no posto seguinte. Você começa com poucas linhas e termina com o sistema inteiro do rali.",
+   "en": "Each stop puts a poster on the wall and asks for a program, which stays in use at the next one. You start with a few lines and finish with the whole rally system."
+  },
+  "toque": {
+   "pt": "Toque num cartaz",
+   "en": "Tap a poster"
+  }
+ },
+ "ciclo": [
+  {
+   "nome": {
+    "pt": "Ler",
+    "en": "Read"
+   },
+   "desc": {
+    "pt": "O pedido do posto e o programa atual.",
+    "en": "The stop’s request and the current program."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Prever",
+    "en": "Predict"
+   },
+   "desc": {
+    "pt": "A saída, ou quem vai ficar esperando.",
+    "en": "The output, or who will be left waiting."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Escrever",
+    "en": "Write"
+   },
+   "desc": {
+    "pt": "Uma parte pequena, já no formato do gofmt.",
+    "en": "One small part, already in gofmt style."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Rodar",
+    "en": "Run"
+   },
+   "desc": {
+    "pt": "E olhar a pista, com uma faixa por goroutine.",
+    "en": "And watch the track, one lane per goroutine."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Complicar",
+    "en": "Stress"
+   },
+   "desc": {
+    "pt": "Trocar a ordem, provocar falhas e mandar parar.",
+    "en": "Change the order, cause failures and ask it to stop."
+   }
+  }
+ ],
+ "missao_demo": {
+  "titulo": {
+   "pt": "A memória que só crescia",
+   "en": "The memory that kept growing"
+  },
+  "cena": {
+   "pt": "O posto pergunta o tempo a três estações e fica com a primeira resposta. Funciona, mas a cada hora o programa ocupa mais memória.",
+   "en": "The stop asks three stations for the time and keeps the first answer. It works, but every hour the program takes up more memory."
+  },
+  "acao": {
+   "pt": "Você prevê o que acontece com as respostas que ninguém lê, olha a pista, descarta a explicação fácil e muda uma linha do código.",
+   "en": "You predict what happens to the answers nobody reads, watch the track, rule out the easy explanation and change one line of code."
+  },
+  "criterio": {
+   "pt": "Depois de 100 consultas, o número de goroutines volta ao inicial, e você explica por que o programa parecia certo.",
+   "en": "After 100 queries, the number of goroutines goes back to where it started, and you explain why the program looked right."
+  },
+  "transferencia": {
+   "pt": "E se quem recebe usar for resposta := range respostas e nunca terminar? Dar mais espaço ao channel não resolve: falta alguém fechá-lo, e só depois do último envio.",
+   "en": "What if the receiver uses for answer := range answers and never finishes? More room in the channel won’t help: someone needs to close it, and only after the last send."
+  }
+ },
+ "personagens_titulo": {
+  "pt": "Quem está no rali",
+  "en": "Who is at the rally"
+ },
+ "personagens": [
+  {
+   "nome": "Cheetah",
+   "arte": "p-cheetah",
+   "cor": "#9a3420",
+   "papel": {
+    "pt": "Guia · guepardo",
+    "en": "Guide · cheetah"
+   },
+   "desc": {
+    "pt": "Corre muito por pouco tempo e depois precisa descansar. Por isso pergunta: rápido para quê, e até quando?",
+    "en": "Runs very fast for a short time and then needs to rest. That’s why Cheetah asks: fast for what, and until when?"
+   }
+  },
+  {
+   "nome": "Madame Órix",
+   "arte": "p-orix",
+   "cor": "#9a3420",
+   "papel": {
+    "pt": "Cronometrista · órix-do-cabo",
+    "en": "Timekeeper · gemsbok"
+   },
+   "desc": {
+    "pt": "Não aceita tempo sem unidade nem erro ignorado. Se algo falhou, ela quer saber onde e por quê.",
+    "en": "She accepts no time without a unit and no ignored error. If something failed, she wants to know where and why."
+   }
+  },
+  {
+   "nome": "Suricatos do Rádio",
+   "arte": "p-suricatos",
+   "cor": "#9a3420",
+   "papel": {
+    "pt": "Mensageiros · suricatos",
+    "en": "Messengers · meerkats"
+   },
+   "desc": {
+    "pt": "São muitos, iguais, e falam ao mesmo tempo, como as goroutines. Quando ninguém os escuta, ficam parados esperando.",
+    "en": "There are many of them, all alike, talking at the same time, like goroutines. When nobody listens, they stand there waiting."
+   }
+  }
+ ],
+ "projeto": {
+  "titulo": {
+   "pt": "O sistema do rali",
+   "en": "The rally system"
+  },
+  "texto": {
+   "pt": "Você constrói uma ferramenta de linha de comando e um pequeno serviço HTTP sobre o mesmo pacote: leitura de dados, regras, consulta concorrente com limite e prazo, testes, medição e encerramento limpo. No meio, o rali muda uma regra de pontuação. O tema pode ser outro, se tiver um trabalho que valha fazer em paralelo e a prova disso. O projeto sai como um módulo Go comum.",
+   "en": "You build a command-line tool and a small HTTP service on top of the same package: data reading, rules, concurrent queries with a limit and a deadline, tests, measurements and a clean shutdown. Halfway through, the rally changes a scoring rule. You can pick another theme, as long as it has work worth doing in parallel and proof of it. The project is exported as a regular Go module."
+  }
+ },
+ "rubrica": [
+  {
+   "nome": {
+    "pt": "Código",
+    "en": "Code"
+   },
+   "ev": {
+    "pt": "Claro, com tipos certos e erros tratados.",
+    "en": "Clear, with the right types and handled errors."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Concorrência",
+    "en": "Concurrency"
+   },
+   "ev": {
+    "pt": "Correta, limitada e encerrada.",
+    "en": "Correct, limited and shut down."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Testes",
+    "en": "Tests"
+   },
+   "ev": {
+    "pt": "E medições que sustentam as escolhas.",
+    "en": "And measurements that back up the choices."
+   },
+   "peso": 25
+  },
+  {
+   "nome": {
+    "pt": "Simplicidade",
+    "en": "Simplicity"
+   },
+   "ev": {
+    "pt": "Instruções claras e decisões defendidas.",
+    "en": "Clear instructions and justified decisions."
+   },
+   "peso": 15
+  }
+ ],
+ "rubrica_nota": {
+  "pt": "Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.",
+  "en": "Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate."
+ },
+ "principios_titulo": {
+  "pt": "Rápido não basta: tem que terminar",
+  "en": "Fast is not enough: it has to finish"
+ },
+ "principios": [
+  {
+   "t": {
+    "pt": "A pista mostra uma ordem possível",
+    "en": "The track shows one possible order"
+   },
+   "d": {
+    "pt": "Um botão procura outra ordem em que o programa falhe, para ninguém confiar na sorte.",
+    "en": "A button looks for another order in which the program fails, so nobody relies on luck."
+   }
+  },
+  {
+   "t": {
+    "pt": "Concorrência é organização",
+    "en": "Concurrency is organization"
+   },
+   "d": {
+    "pt": "Fazer várias coisas ao mesmo tempo nem sempre deixa o programa mais rápido. Você mede antes de dizer.",
+    "en": "Doing many things at once doesn’t always make a program faster. You measure before you say so."
+   }
+  },
+  {
+   "t": {
+    "pt": "O simples também vence",
+    "en": "Simple wins too"
+   },
+   "d": {
+    "pt": "Há missões em que o certo é tirar a concorrência que não ajuda.",
+    "en": "In some missions, the right move is to remove concurrency that doesn’t help."
+   }
+  },
+  {
+   "t": {
+    "pt": "Mensagem original, com explicação",
+    "en": "Original message, explained"
+   },
+   "d": {
+    "pt": "O que a ferramenta go disser aparece inteiro, com o sentido ao lado.",
+    "en": "Whatever the go tool says appears in full, with its meaning beside it."
+   }
+  }
+ ],
+ "enquanto": {
+  "slug": "ant-api",
+  "nome": "Ant.api",
+  "texto": {
+   "pt": "O Ant.api já está no ar e é gratuito: aprenda back-end e APIs, o assunto do posto 10 deste rali.",
+   "en": "Ant.api is already live and free: learn back-end and APIs, the subject of stop 10 in this rally."
+  }
+ },
+ "aviso_rodape": {
+  "pt": "Go é uma marca do Google; este é um projeto independente. O guepardo é o animal terrestre mais veloz em distâncias curtas e perdeu a maior parte do território onde vivia.",
+  "en": "Go is a trademark of Google; this is an independent project. The cheetah is the fastest land animal over short distances and has lost most of the land where it used to live."
+ },
+ "atos": [
+  {
+   "nome": {
+    "pt": "Largada",
+    "en": "Start"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Equipe",
+    "en": "Team"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Pista",
+    "en": "Track"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Chegada",
+    "en": "Finish"
+   }
+  }
+ ],
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Start Line",
+   "nome_pt": "Largada",
+   "ato": 1,
+   "comp": {
+    "pt": "Pacote, função main, variáveis, tipos, constantes, gofmt e comando go",
+    "en": "Packages, the main function, variables, types, constants, gofmt and the go command"
+   },
+   "missao": {
+    "pt": "Anunciar a largada com o número e o nome da equipe.",
+    "en": "Announce the start with the team’s number and name."
+   },
+   "sabe": {
+    "pt": "Compilar, formatar e ler um erro de compilação.",
+    "en": "Compile, format and read a compile error."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Signals",
+   "nome_pt": "Sinais",
+   "ato": 1,
+   "comp": {
+    "pt": "Condições, switch, o laço for, funções com vários retornos e defer",
+    "en": "Conditions, switch, the for loop, functions with multiple returns and defer"
+   },
+   "missao": {
+    "pt": "Classificar os carros por tempo e categoria.",
+    "en": "Sort the cars by time and category."
+   },
+   "sabe": {
+    "pt": "Escolher o limite certo do laço e dar nome ao que volta.",
+    "en": "Choose the right loop limit and name what comes back."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Baggage",
+   "nome_pt": "Bagagem",
+   "ato": 1,
+   "comp": {
+    "pt": "Arrays, slices, capacidade, append, maps, textos e runas",
+    "en": "Arrays, slices, capacity, append, maps, strings and runes"
+   },
+   "missao": {
+    "pt": "Descobrir por que mudar uma lista alterou outra.",
+    "en": "Find out why changing one list altered another."
+   },
+   "sabe": {
+    "pt": "Prever quando dois slices dividem os mesmos dados e copiar se preciso.",
+    "en": "Predict when two slices share the same data, and copy if needed."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Machine",
+   "nome_pt": "Máquina",
+   "ato": 1,
+   "comp": {
+    "pt": "Structs, métodos, ponteiros, valor zero e composição",
+    "en": "Structs, methods, pointers, zero values and composition"
+   },
+   "missao": {
+    "pt": "Montar a ficha dos carros sem estado inválido.",
+    "en": "Build the car records with no invalid state."
+   },
+   "sabe": {
+    "pt": "Escolher entre valor e ponteiro, e dizer por quê.",
+    "en": "Choose between value and pointer, and say why."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Handshake",
+   "nome_pt": "Encaixe",
+   "ato": 2,
+   "comp": {
+    "pt": "Interfaces pequenas, satisfação implícita, generics e quando não usar",
+    "en": "Small interfaces, implicit satisfaction, generics and when not to use them"
+   },
+   "missao": {
+    "pt": "Trocar o rádio por outro sem reescrever o sistema.",
+    "en": "Swap the radio for another without rewriting the system."
+   },
+   "sabe": {
+    "pt": "Definir a interface do lado de quem usa.",
+    "en": "Define the interface on the side that uses it."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Breakdown",
+   "nome_pt": "Pane",
+   "ato": 2,
+   "comp": {
+    "pt": "Erros como valores, contexto do erro, errors.Is e errors.As, panic e recover",
+    "en": "Errors as values, error context, errors.Is and errors.As, panic and recover"
+   },
+   "missao": {
+    "pt": "Registrar uma pane com informação para consertar.",
+    "en": "Report a breakdown with enough information to fix it."
+   },
+   "sabe": {
+    "pt": "Nunca engolir um erro e preservar a causa.",
+    "en": "Never swallow an error, and keep its cause."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "Relay",
+   "nome_pt": "Revezamento",
+   "ato": 3,
+   "comp": {
+    "pt": "Goroutines, channels, fechamento, select e WaitGroup",
+    "en": "Goroutines, channels, closing, select and WaitGroup"
+   },
+   "missao": {
+    "pt": "Reunir os recados de vários postos.",
+    "en": "Gather the messages from several stops."
+   },
+   "sabe": {
+    "pt": "Garantir que toda mensagem chega e que o programa termina.",
+    "en": "Make sure every message arrives and the program ends."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "Red Flag",
+   "nome_pt": "Bandeira vermelha",
+   "ato": 3,
+   "comp": {
+    "pt": "Context, cancelamento, prazo, vazamento de goroutine e trabalho em grupo",
+    "en": "Context, cancellation, deadlines, goroutine leaks and group work"
+   },
+   "missao": {
+    "pt": "Interromper a prova sem deixar mensageiro esperando.",
+    "en": "Stop the race without leaving any messenger waiting."
+   },
+   "sabe": {
+    "pt": "Cancelar e provar que nenhuma goroutine sobrou.",
+    "en": "Cancel and prove that no goroutine is left behind."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Pit Stop",
+   "nome_pt": "Box",
+   "ato": 3,
+   "comp": {
+    "pt": "Mutex, corrida de dados, race detector, contador atômico, limite de trabalhadores e contrapressão",
+    "en": "Mutex, data races, the race detector, atomic counters, worker limits and backpressure"
+   },
+   "missao": {
+    "pt": "Contar voltas quando muitos carros passam juntos.",
+    "en": "Count laps when many cars pass together."
+   },
+   "sabe": {
+    "pt": "Contar certo em qualquer ordem e defender channel ou mutex.",
+    "en": "Count right in any order and justify a channel or a mutex."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Checkpoint",
+   "nome_pt": "Posto de controle",
+   "ato": 4,
+   "comp": {
+    "pt": "net/http, JSON, validação, prazos, logs e encerramento limpo",
+    "en": "net/http, JSON, validation, deadlines, logs and graceful shutdown"
+   },
+   "missao": {
+    "pt": "Abrir o posto de consulta de tempos.",
+    "en": "Open the stop where anyone can look up times."
+   },
+   "sabe": {
+    "pt": "Recusar entrada ruim e concluir os pedidos em curso ao desligar.",
+    "en": "Refuse bad input and finish ongoing requests when shutting down."
+   }
+  },
+  {
+   "n": 11,
+   "nome": "Workshop",
+   "nome_pt": "Oficina",
+   "ato": 4,
+   "comp": {
+    "pt": "Módulos, dependências, testes em tabela, fuzzing, benchmark e pprof",
+    "en": "Modules, dependencies, table-driven tests, fuzzing, benchmarks and pprof"
+   },
+   "missao": {
+    "pt": "Achar o trecho que atrasa a apuração.",
+    "en": "Find the part that slows down the results."
+   },
+   "sabe": {
+    "pt": "Medir a melhora e proteger o comportamento com teste.",
+    "en": "Measure the improvement and protect the behavior with a test."
+   }
+  },
+  {
+   "n": 12,
+   "nome": "Finish",
+   "nome_pt": "Chegada",
+   "ato": 4,
+   "comp": {
+    "pt": "Projeto final: uma ferramenta e um serviço, testados e entregues",
+    "en": "Final project: a tool and a service, tested and delivered"
+   },
+   "missao": {
+    "pt": "Entregar o sistema do rali e atender a uma mudança.",
+    "en": "Deliver the rally system and handle a change."
+   },
+   "sabe": {
+    "pt": "Apresentar código, testes, encerramento e instruções.",
+    "en": "Present code, tests, shutdown and instructions."
+   }
+  }
+ ],
+ "pergunta": {
+  "tipo": "rodadas",
+  "rodadas": [
+   {
+    "arte": "leitura-1",
+    "arte_fim": "leitura-1b",
+    "situacao": {
+     "pt": "Três suricatos levam a pergunta, cada um a uma estação. No rádio, só dá para entregar o recado quando alguém está escutando. O posto escuta uma vez e vai embora.",
+     "en": "Three meerkats take the question, each to one station. On the radio, a message only goes through while someone is listening. The stop listens once and leaves."
+    },
+    "situacao_fim": {
+     "pt": "O primeiro entregou. Os outros dois estão com o recado na mão, à espera de alguém que não vai voltar.",
+     "en": "The first one delivered. The other two are holding their messages, waiting for someone who won’t come back."
+    },
+    "pergunta": {
+     "pt": "O que acontece com os outros dois suricatos?",
+     "en": "What happens to the other two meerkats?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Entregam o recado e vão embora",
+       "en": "They deliver and leave"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Para entregar, alguém precisa escutar. O posto só escutou uma vez.",
+       "en": "To deliver, someone has to be listening. The stop listened only once."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Somem quando a função termina",
+       "en": "They vanish when the function ends"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Em Go, uma goroutine não termina porque a função que a criou terminou.",
+       "en": "In Go, a goroutine doesn’t end because the function that started it did."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Ficam parados, esperando",
+       "en": "They stand there, waiting"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Num channel sem espaço, quem envia espera até alguém receber.",
+       "en": "That’s it. On a channel with no room, the sender waits until someone receives."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-2",
+    "arte_fim": "leitura-2b",
+    "situacao": {
+     "pt": "Cada consulta cria três suricatos, e só um consegue entregar. O posto repete a consulta 100 vezes.",
+     "en": "Each query creates three meerkats, and only one gets to deliver. The stop repeats the query 100 times."
+    },
+    "situacao_fim": {
+     "pt": "São 2 parados por consulta × 100 = 200 goroutines. Cada uma ocupa memória, e o Go não as encerra sozinho.",
+     "en": "That is 2 stuck per query × 100 = 200 goroutines. Each one takes up memory, and Go won’t end them on its own."
+    },
+    "pergunta": {
+     "pt": "Depois de 100 consultas, quantos ficaram esperando?",
+     "en": "After 100 queries, how many are left waiting?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Nenhum: o Go limpa sozinho",
+       "en": "None: Go cleans up on its own"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "O coletor de lixo cuida de memória sem uso. Uma goroutine parada não é encerrada por ele.",
+       "en": "The garbage collector handles unused memory. It doesn’t end a stuck goroutine."
+      }
+     },
+     {
+      "texto": {
+       "pt": "2",
+       "en": "2"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Esses são os de uma consulta só. Foram 100.",
+       "en": "Those are from a single query. There were 100."
+      }
+     },
+     {
+      "texto": {
+       "pt": "200",
+       "en": "200"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. É o que se chama de vazamento de goroutine.",
+       "en": "That’s it. This is called a goroutine leak."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-3",
+    "arte_fim": "leitura-3b",
+    "situacao": {
+     "pt": "O channel é o rádio: por ele passam os recados. A primeira linha do código cria esse rádio. Falta mudar uma coisa para que os três consigam entregar e ir embora.",
+     "en": "The channel is the radio: messages travel through it. The first line of the code creates that radio. One change is needed so that all three can deliver and leave."
+    },
+    "situacao_fim": {
+     "pt": "Agora há um lugar para cada recado. Os três entregam e vão embora, mesmo que o posto só leia o primeiro.",
+     "en": "Now there is a slot for each message. All three deliver and leave, even if the stop reads only the first."
+    },
+    "pergunta": {
+     "pt": "Qual mudança resolve?",
+     "en": "Which change fixes it?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Dar ao channel um lugar por estação",
+       "en": "Give the channel one slot per station"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Com espaço para todos, ninguém precisa esperar para entregar.",
+       "en": "That’s it. With room for everyone, nobody has to wait to deliver."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Fechar o channel depois da primeira resposta",
+       "en": "Close the channel after the first answer"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Quem enviasse depois causaria um panic: enviar num channel fechado derruba o programa.",
+       "en": "Anyone sending after that would cause a panic: sending on a closed channel crashes the program."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Esperar 5 segundos antes de sair",
+       "en": "Wait 5 seconds before leaving"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Esperar não é escutar. Os dois continuariam com o recado na mão.",
+       "en": "Waiting is not listening. The two would still be holding their messages."
+      }
+     }
+    ]
+   }
+  ],
+  "nome_rodada": {
+   "pt": "Etapa",
+   "en": "Step"
+  },
+  "errado": {
+   "pt": "Ainda não. Leia o motivo e tente outra.",
+   "en": "Not yet. Read why and try another."
+  },
+  "amigo": "p-orix",
+  "aviso": {
+   "pt": "Mesa da Madame Órix",
+   "en": "Madame Órix’s desk"
+  },
+  "convite": {
+   "pt": "O programa responde certo, mas a memória só cresce. Descubra por quê e conserte uma linha.",
+   "en": "The program gives the right answer, but memory keeps growing. Find out why and fix one line."
+  },
+  "comeco": {
+   "pt": "Rápido para quê, e até quando?",
+   "en": "Fast for what, and until when?"
+  },
+  "certo": {
+   "pt": "Boa! Olhe a pista.",
+   "en": "Nice! Look at the track."
+  },
+  "acabou": {
+   "pt": "Pronto: todo mundo voltou para casa.",
+   "en": "Done: everyone made it home."
+  },
+  "fim": {
+   "titulo": {
+    "pt": "Ninguém ficou para trás",
+    "en": "Nobody left behind"
+   },
+   "texto": {
+    "pt": "Você previu a espera, contou o vazamento e deu espaço ao channel. No jogo, você ainda usa context para avisar as estações atrasadas que podem parar.",
+    "en": "You predicted the wait, counted the leak and gave the channel room. In the game, you also use context to tell the late stations they can stop."
+   }
+  }
+ },
+ "mvp": {
+  "texto": {
+   "pt": "O primeiro recorte traz os mundos 1 a 6, da primeira linha ao tratamento de erros, com código rodando de verdade.",
+   "en": "The first slice brings worlds 1 to 6, from the first line to error handling, with code that really runs."
+  },
+  "mundos": [
+   "Start Line",
+   "Signals",
+   "Baggage",
+   "Machine",
+   "Handshake",
+   "Breakdown"
+  ]
+ }
+}
